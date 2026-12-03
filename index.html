@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>04 Challenge</title>
+  </head>
+  <body>
+    <main></main>
+    <script>
+      "use strict";
+
+      // Challenge 1
+      const calculateDiscount = (price) => price - price * 0.1;
+      const discount = calculateDiscount(1000);
+      console.log(discount);
+
+      //   Challenge 2
+
+      const calculateTax = (price) => {
+        const tax = 0.14;
+        return price + price * tax;
+      };
+
+      console.log(calculateTax(500));
+
+      //   Challenge 3
+
+      const calculateAverage = (a, b, c) => (a + b + c) / 3;
+      console.log(calculateAverage(80, 90, 100));
+
+      //   Challenge 4
+
+      const convertToHours = (minutes) => {
+        const hours = Math.floor(minutes / 60);
+        const remainingMinutes = minutes % 60;
+        return `${hours} hours and ${remainingMinutes} minutes`;
+      };
+      console.log(convertToHours(150));
+
+      //   Challenge 5
+
+      const calculateSalary = (salary) => {
+        const bonusSalary = salary * 0.15;
+        const salaryDeduction = salary * 0.05;
+        return salary + bonusSalary - salaryDeduction;
+      };
+
+      console.log(calculateSalary(10000));
+
+      //   Challenge 6
+
+      const calculatePerimeter = (width, height) => (width + height) * 2;
+      console.log(calculatePerimeter(10, 5));
+
+      //   Challenge 7
+      const formatFullName = (firstName, lastName) =>
+        firstName.trim().toUpperCase() + " " + lastName.trim().toUpperCase();
+      console.log(formatFullName("  John", "Doe  "));
+
+      //   Challenge 8
+      const convertTemperature = (temperature) => (temperature * 9) / 5 + 32;
+
+      console.log(convertTemperature(25));
+
+      //   Challenge 9
+
+      const generateProduct = (name, id) =>
+        name.trim().toUpperCase().replaceAll(" ", "-") + "-" + id;
+
+      console.log(generateProduct(" gaming mouse ", 105));
+    </script>
+  </body>
+</html>
